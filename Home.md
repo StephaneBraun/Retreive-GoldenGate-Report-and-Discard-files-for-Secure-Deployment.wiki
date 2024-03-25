@@ -5,7 +5,7 @@ It works with GoldenGate Microservices Deployments in secure mode.
 
 Prerequisites:
 - JDK 1.8 minimum
-- Have a properties file in the jar launch directory. Example oggConnect.properties
+- Have a properties file in the jar launch directory. Example oggConnectecure.properties
 
       oggUrl=https:// ip adress or alias hostname:service manager port
       defaultDir=output directory
